@@ -11,6 +11,6 @@
 
 두 수정은 자동 시험에서 확인했습니다. 실제 경기에서 간헐적 복구 오류 재발 여부와 저장한 구종 규칙의 체감은 확인 중입니다.
 
-- [전체 사용 설명서 378장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_485.ko.md)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.485_사용설명서.pdf)
-- [0.7.159~0.7.485 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_485.ko.md)
+- [전체 사용 설명서 378장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/USER_GUIDE_0_7_485.ko.md)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/manual/PROSPI26_Studio_0.7.485_사용설명서.pdf)
+- [0.7.159~0.7.485 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/CHANGES_0_7_159_TO_485.ko.md)
