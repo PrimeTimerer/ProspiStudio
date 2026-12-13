@@ -10,9 +10,9 @@
 
 특수 궤도는 투구 요청과 공 비행까지의 연결을 확인했습니다. 리플레이에서 포수 미트 위치를 정하는 입력은 확인되지 않아 이번 판의 특수 궤도는 이전과 같습니다. 경기 중 동작과 저장 후 재실행은 실제 게임 확인이 남아 있습니다.
 
-- [전체 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_486.ko.md)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.486_사용설명서.pdf)
-- [0.7.159~0.7.486 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_486.ko.md)
+- [전체 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/USER_GUIDE_0_7_486.ko.md)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/manual/PROSPI26_Studio_0.7.486_사용설명서.pdf)
+- [0.7.159~0.7.486 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/CHANGES_0_7_159_TO_486.ko.md)
 
 ## 파일 확인 정보
 
