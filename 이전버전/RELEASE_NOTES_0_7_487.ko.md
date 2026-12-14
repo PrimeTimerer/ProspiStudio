@@ -10,9 +10,9 @@
 
 제보자가 0.7.486에서 홈런 세리머니 자동 랜덤이 경기 도중 반영되는 것을 확인했습니다. 특수 궤도에서 ‘도착점을 게임에 알리기’를 켜면 리플레이의 미트와 공 위치도 일치했다고 합니다. 팀에디트 변경이 재실행 뒤에도 유지된다는 확인도 받았습니다. 고질라 표시와 효과는 실제 게임에서 확인이 남아 있습니다.
 
-- [전체 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_487.ko.md)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.487_사용설명서.pdf)
-- [0.7.159~0.7.487 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_487.ko.md)
+- [전체 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/USER_GUIDE_0_7_487.ko.md)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/manual/PROSPI26_Studio_0.7.487_사용설명서.pdf)
+- [0.7.159~0.7.487 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/CHANGES_0_7_159_TO_487.ko.md)
 
 ## 파일 확인 정보
 
