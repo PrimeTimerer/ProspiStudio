@@ -13,9 +13,9 @@
 
 ## 사용 안내
 
-- [전체 사용 설명서 381장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_488.ko.md)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.488_사용설명서.pdf)
-- [0.7.159~0.7.488 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_488.ko.md)
+- [전체 사용 설명서 381장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/USER_GUIDE_0_7_488.ko.md)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/manual/PROSPI26_Studio_0.7.488_사용설명서.pdf)
+- [0.7.159~0.7.488 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/%EC%9D%B4%EC%A0%84%EB%B2%84%EC%A0%84/CHANGES_0_7_159_TO_488.ko.md)
 
 ## 파일 확인 정보
 
