@@ -14,9 +14,9 @@
 
 ## 사용 안내
 
-- [변경된 기능 사용법 · 390장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_500.ko.md#390-구종-규칙-안정화-오리지널-슬롯-편집-전술-혼합-조작과-계투-투타겸업-07500)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.500_사용설명서.pdf)
-- [0.7.159~0.7.500 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_500.ko.md)
+- [변경된 기능 사용법 · 390장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_500.ko.md#390-구종-규칙-안정화-오리지널-슬롯-편집-전술-혼합-조작과-계투-투타겸업-07500)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/manual/PROSPI26_Studio_0.7.500_사용설명서.pdf)
+- [0.7.159~0.7.500 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/CHANGES_0_7_159_TO_500.ko.md)
 
 ## 파일 확인 정보
 
