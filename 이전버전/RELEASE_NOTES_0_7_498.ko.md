@@ -14,9 +14,9 @@
 
 ## 사용 안내
 
-- [변경된 기능 사용법 · 389장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_498.ko.md#389-선발-지정과-투타겸업-전술-경기와-배트-파손-07498)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.498_사용설명서.pdf)
-- [0.7.159~0.7.498 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_498.ko.md)
+- [변경된 기능 사용법 · 389장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_498.ko.md#389-선발-지정과-투타겸업-전술-경기와-배트-파손-07498)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/manual/PROSPI26_Studio_0.7.498_사용설명서.pdf)
+- [0.7.159~0.7.498 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/CHANGES_0_7_159_TO_498.ko.md)
 
 ## 파일 확인 정보
 
