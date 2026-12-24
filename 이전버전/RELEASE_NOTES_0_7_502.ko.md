@@ -20,9 +20,9 @@
 
 ## 사용 안내
 
-- [구종별 설정과 60초 랜덤 사용법 · 391장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_502.ko.md#391-구위와-무게-초속과-종속-양타-홈런-세레머니-0750107502)
-- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.502_사용설명서.pdf)
-- [0.7.159~0.7.502 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_502.ko.md)
+- [구종별 설정과 60초 랜덤 사용법 · 391장](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_502.ko.md#391-구위와-무게-초속과-종속-양타-홈런-세레머니-0750107502)
+- [PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/manual/PROSPI26_Studio_0.7.502_사용설명서.pdf)
+- [0.7.159~0.7.502 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/CHANGES_0_7_159_TO_502.ko.md)
 
 ## 파일 확인 정보
 
