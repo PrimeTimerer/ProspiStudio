@@ -4,7 +4,7 @@
 
 **한 선수만 바꾸려면 게임 번호를 등록하지 마세요.** DIRECT에서 선수 목록을 읽고, 저장한 폼에서 **선수에게만 쓰기**를 선택하면 됩니다. 같은 번호를 쓰는 선수 전부를 바꿀 때만 **게임에 등록**을 켜세요.
 
-[392장 타자폼 만들기](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_504.ko.md#392-타자폼-만들기-0750307504) · [393장 와인드업·세트 만들기](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_504.ko.md#393-와인드업과-세트-투구폼-만들기-0750307504) · [394장 개인 적용·번호 등록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_504.ko.md#394-특정-선수와-게임-번호에-실시간-적용하기-07504) · [395장 내보내기·원본 복구](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_504.ko.md#395-폼-내보내기와-게임-종료-후-적용-및-복구-0750307504)
+[392장 타자폼 만들기](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_504.ko.md#392-타자폼-만들기-0750307504) · [393장 와인드업·세트 만들기](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_504.ko.md#393-와인드업과-세트-투구폼-만들기-0750307504) · [394장 개인 적용·번호 등록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_504.ko.md#394-특정-선수와-게임-번호에-실시간-적용하기-07504) · [395장 내보내기·원본 복구](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_504.ko.md#395-폼-내보내기와-게임-종료-후-적용-및-복구-0750307504)
 
 ## 0.7.503에서 추가한 제작과 출력 기능
 
@@ -45,7 +45,7 @@
 
 파일 생성·출력·복구, 선택한 선수 구분과 번호 등록 해제는 분리된 테스트 환경에서 확인했습니다. 실제 경기와 포스트시즌의 동작 재생은 확인 중입니다. 문제가 있으면 [GitHub 이슈](https://github.com/PrimeTimerer/ProspiStudio/issues)에 게임 모드, 폼 종류, 적용 방식과 폼 번호, 다시 불러온 시점을 적어 주세요.
 
-[PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.504_사용설명서.pdf) · [전체 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_504.ko.md)
+[PDF 사용 설명서](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/manual/PROSPI26_Studio_0.7.504_사용설명서.pdf) · [전체 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/CHANGES_0_7_159_TO_504.ko.md)
 
 ## 파일 확인 정보
 
