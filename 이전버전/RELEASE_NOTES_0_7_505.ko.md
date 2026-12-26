@@ -31,9 +31,9 @@
 
 ## 사용 안내와 확인 범위
 
-[396장 홈런 모션](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_505.ko.md#396-양타-확정-홈런-모션-60초-랜덤-07505) · [397장 WBC](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_505.ko.md#397-wbc-대표팀-교체와-구종-보존-07505) · [398장 야수 능력 타입](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_505.ko.md#398-이도류-선수의-야수-능력-타입-바꾸기-07505) · [399장 상단 버튼](https://github.com/PrimeTimerer/ProspiStudio/blob/main/USER_GUIDE_0_7_505.ko.md#399-상단-버튼이-잘릴-때-07505)
+[396장 홈런 모션](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_505.ko.md#396-양타-확정-홈런-모션-60초-랜덤-07505) · [397장 WBC](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_505.ko.md#397-wbc-대표팀-교체와-구종-보존-07505) · [398장 야수 능력 타입](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_505.ko.md#398-이도류-선수의-야수-능력-타입-바꾸기-07505) · [399장 상단 버튼](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/USER_GUIDE_0_7_505.ko.md#399-상단-버튼이-잘릴-때-07505)
 
-[사용 설명서 PDF](https://github.com/PrimeTimerer/ProspiStudio/blob/main/manual/PROSPI26_Studio_0.7.505_사용설명서.pdf) · [전체 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/CHANGES_0_7_159_TO_505.ko.md)
+[사용 설명서 PDF](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/manual/PROSPI26_Studio_0.7.505_사용설명서.pdf) · [전체 변경 기록](https://github.com/PrimeTimerer/ProspiStudio/blob/main/이전버전/CHANGES_0_7_159_TO_505.ko.md)
 
 별도 테스트 환경에서 모션과 리플레이 번호 유지, 대표팀 교체와 되돌리기, 야수 능력 타입 변경과 복원을 확인했습니다. 실제 경기와 포스트시즌, 저장 후 다시 불러온 결과는 확인 중입니다. 사용 전 세이브를 백업해 주세요. 문제가 남아 있으면 [GitHub 이슈](https://github.com/PrimeTimerer/ProspiStudio/issues)에 게임 모드, 선수와 설정, 재현 순서와 결과 화면을 남겨 주세요.
 
